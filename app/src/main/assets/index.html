@@ -110,29 +110,122 @@
  .slot-art{width:75%}
 }
 
+
+/* REX AUTH + RESPONSIVE FIT */
+.auth-screen{overflow:hidden!important;padding:0!important;background:
+ radial-gradient(ellipse at 18% 18%,#42246f 0,transparent 48%),
+ radial-gradient(ellipse at 90% 85%,#172e59 0,transparent 42%),#090716}
+.auth-screen.active{display:flex;flex-direction:column}
+.auth-screen>.topbar{position:relative;flex:0 0 clamp(44px,9vh,58px);height:clamp(44px,9vh,58px);min-height:0}
+.auth-shell{flex:1;min-height:0;width:100%;max-width:1250px;margin:0 auto;padding:clamp(10px,2.2vh,22px) clamp(12px,3vw,36px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,3vw,36px);align-items:stretch}
+.auth-visual{position:relative;min-width:0;min-height:0;overflow:hidden;border:1px solid #7654b6;border-radius:22px;
+ background:radial-gradient(ellipse at 50% 45%,#51358b 0,#241743 55%,#120d24 100%);
+ display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:inset 0 0 45px #9c6aff22,0 12px 30px #0006}
+.auth-orbit{position:absolute;border:1px solid #c6a0ff35;border-radius:50%;width:min(72%,390px);aspect-ratio:1;pointer-events:none}
+.orbit-one{transform:scaleY(.38) rotate(-18deg)}.orbit-two{transform:scaleY(.7) rotate(35deg);width:min(90%,470px)}
+.auth-kicker{position:relative;z-index:1;color:#b9a2e8;font-size:clamp(8px,1.5vh,12px);font-weight:800;letter-spacing:clamp(2px,.5vw,5px)}
+.auth-logo{position:relative;z-index:1;font-size:clamp(46px,10vh,90px);font-weight:1000;letter-spacing:clamp(5px,1vw,12px);line-height:1.05;text-shadow:0 0 25px #a45cff99}
+.auth-logo span{color:var(--cyan)}.auth-club{position:relative;z-index:1;font-size:clamp(10px,2vh,16px);letter-spacing:clamp(4px,.8vw,9px);color:#d8c9f5;font-weight:800}
+.auth-machine{position:relative;z-index:1;margin-top:clamp(10px,2.5vh,24px);padding:clamp(8px,1.8vh,16px) clamp(18px,3vw,34px);border:2px solid #9c78e8;border-radius:17px;background:linear-gradient(145deg,#36205f,#140e2b);box-shadow:0 0 25px #a55bff55,inset 0 0 18px #0008;text-align:center}
+.auth-machine>span{display:block;color:#ffe47b;font-size:clamp(16px,3vh,27px);line-height:1.1}
+.auth-machine>div{display:flex;gap:clamp(5px,1vw,10px);margin:5px 0}
+.auth-machine b{display:grid;place-items:center;width:clamp(34px,5vw,58px);height:clamp(36px,8vh,65px);border-radius:8px;background:linear-gradient(#fff,#d9c8fa);color:#8b35a8;font-size:clamp(23px,5vh,42px);text-shadow:0 2px white}
+.auth-machine small{font-size:clamp(6px,1.1vh,9px);letter-spacing:1px;color:#cbb8ec}
+.auth-status{position:absolute;bottom:clamp(8px,2vh,18px);font-size:clamp(7px,1.2vh,10px);letter-spacing:1.5px;color:#c4b4df}
+.auth-status i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 9px var(--green);margin-right:6px}
+.auth-form-wrap{min-width:0;min-height:0;display:flex;align-items:center;justify-content:center}
+.auth-form-card{width:min(100%,440px);max-height:100%;overflow:auto;padding:clamp(15px,3vh,30px) clamp(17px,3vw,34px);border:1px solid #59417e;border-radius:20px;background:linear-gradient(145deg,#211638f5,#100c20f5);box-shadow:0 15px 38px #0008}
+.auth-heading{font-size:clamp(17px,3vh,25px);font-weight:1000;letter-spacing:1.5px;text-align:center}
+.auth-subtitle{text-align:center;color:#b5a5ca;font-size:clamp(9px,1.5vh,12px);margin:6px 0 clamp(10px,2vh,20px)}
+.auth-form-card .field{margin:clamp(8px,1.6vh,14px) 0}
+.auth-form-card .field label{font-size:clamp(8px,1.25vh,10px);margin-bottom:5px}
+.auth-form-card .field input{padding:clamp(9px,1.8vh,13px) 13px;font-size:clamp(11px,1.7vh,14px);min-height:38px}
+.auth-submit{margin-top:clamp(6px,1.3vh,12px);min-height:40px;padding:10px 16px}
+.auth-divider{display:flex;align-items:center;gap:10px;margin:clamp(8px,1.6vh,15px) 0 2px;color:#9c8aaf;font-size:8px;letter-spacing:1.5px}
+.auth-divider:before,.auth-divider:after{content:"";height:1px;flex:1;background:#49345f}
+.auth-register{margin-top:0;padding:8px 10px;font-weight:900}
+.auth-register b{margin-left:8px;color:white}
+.auth-note{text-align:center;color:#8f82a2;font-size:clamp(7px,1.1vh,9px);line-height:1.4;margin:5px 0 0}
+@media(max-width:700px){
+ .auth-shell{gap:10px;padding:9px}
+ .auth-visual{border-radius:15px}
+ .auth-form-card{border-radius:15px}
+}
+@media(max-height:460px){
+ .auth-screen>.topbar{flex-basis:42px;height:42px}
+ .auth-shell{padding:6px 10px;gap:10px}
+ .auth-machine{margin-top:7px;padding:6px 14px}
+ .auth-machine b{height:34px}
+ .auth-status{bottom:5px}
+ .auth-form-card{padding:10px 16px}
+ .auth-subtitle{margin:4px 0 7px}
+ .auth-form-card .field{margin:6px 0}
+ .auth-form-card .field input{min-height:34px;padding:7px 10px}
+ .auth-submit{min-height:34px;padding:7px}
+ .auth-divider{margin:6px 0 0}
+ .auth-register{padding:5px}
+}
+@media(max-width:560px){
+ .auth-shell{grid-template-columns:.82fr 1.18fr}
+ .auth-kicker{letter-spacing:1px}
+ .auth-logo{letter-spacing:3px}
+ .auth-machine{padding:6px 9px}
+}
+
 </style>
 </head>
 <body>
 <div id="app">
 <div id="toast" class="toast"></div>
-<section id="login" class="screen no-nav active">
+<section id="login" class="screen no-nav active auth-screen">
  <div class="topbar"><div class="brand">REX<i>.</i></div><span class="chip">GAME CLUB</span></div>
- <div class="panel form"><div class="formlogo">REX<i>.</i></div><p class="center tiny">WELCOME BACK TO THE CLUB</p>
-  <div class="field"><label>PLAYER ID</label><input id="loginName" autocomplete="username" placeholder="Enter player ID"></div>
-  <div class="field"><label>PASSWORD</label><input id="loginPass" type="password" autocomplete="current-password" placeholder="Enter password"></div>
-  <button class="primary wide" onclick="loginDemo()">LOGIN</button>
-  <button class="linkbtn wide" onclick="show('register')">CREATE NEW ACCOUNT</button>
-  <p class="center tiny">DEMO INTERFACE • ONLINE CONNECTION REQUIRED</p>
- </div>
+ <main class="auth-shell">
+  <div class="auth-visual">
+   <div class="auth-orbit orbit-one"></div><div class="auth-orbit orbit-two"></div>
+   <div class="auth-kicker">WELCOME TO THE</div>
+   <div class="auth-logo">REX<span>.</span></div>
+   <div class="auth-club">GAME CLUB</div>
+   <div class="auth-machine"><span>♛</span><div><b>7</b><b>7</b><b>7</b></div><small>YOUR NEXT ADVENTURE STARTS HERE</small></div>
+   <div class="auth-status"><i></i> ONLINE CONNECTION REQUIRED</div>
+  </div>
+  <div class="auth-form-wrap">
+   <div class="auth-form-card">
+    <div class="auth-heading">PLAYER LOGIN</div>
+    <p class="auth-subtitle">Welcome back. Enter your player details.</p>
+    <div class="field"><label for="loginName">PLAYER ID</label><input id="loginName" autocomplete="username" placeholder="Enter player ID"></div>
+    <div class="field"><label for="loginPass">PASSWORD</label><input id="loginPass" type="password" autocomplete="current-password" placeholder="Enter password"></div>
+    <button class="primary wide auth-submit" onclick="loginDemo()">LOGIN TO REX</button>
+    <div class="auth-divider"><span>NEW TO THE CLUB?</span></div>
+    <button class="linkbtn wide auth-register" onclick="show('register')">CREATE NEW ACCOUNT <b>→</b></button>
+    <p class="auth-note">Demo interface only. Real account sign-in is not connected to a game server yet.</p>
+   </div>
+  </div>
+ </main>
 </section>
-<section id="register" class="screen no-nav">
- <div class="topbar"><button class="iconbtn" onclick="show('login')">← BACK</button><div class="brand">REX<i>.</i></div><span class="tiny">REGISTER</span></div>
- <div class="panel form"><h2 class="center">Create Player</h2><p class="center sub">Join the REX Game Club</p>
-  <div class="field"><label>PLAYER NAME</label><input id="regName" placeholder="Choose a player name"></div>
-  <div class="field"><label>PASSWORD</label><input id="regPass" type="password" placeholder="Create password"></div>
-  <button class="primary wide" onclick="registerDemo()">CREATE ACCOUNT</button>
-  <p class="center tiny">Account creation needs a connected game server.</p>
- </div>
+<section id="register" class="screen no-nav auth-screen">
+ <div class="topbar"><button class="iconbtn" onclick="show('login')">← BACK</button><div class="brand">REX<i>.</i></div><span class="chip">REGISTER</span></div>
+ <main class="auth-shell">
+  <div class="auth-visual register-visual">
+   <div class="auth-orbit orbit-one"></div><div class="auth-orbit orbit-two"></div>
+   <div class="auth-kicker">BECOME A MEMBER OF</div>
+   <div class="auth-logo">REX<span>.</span></div>
+   <div class="auth-club">GAME CLUB</div>
+   <div class="auth-machine"><span>✦</span><div><b>R</b><b>E</b><b>X</b></div><small>CREATE YOUR PLAYER IDENTITY</small></div>
+   <div class="auth-status"><i></i> ONLINE CONNECTION REQUIRED</div>
+  </div>
+  <div class="auth-form-wrap">
+   <div class="auth-form-card">
+    <div class="auth-heading">CREATE PLAYER</div>
+    <p class="auth-subtitle">Join the REX Game Club.</p>
+    <div class="field"><label for="regName">PLAYER NAME</label><input id="regName" autocomplete="username" placeholder="Choose a player name"></div>
+    <div class="field"><label for="regPass">PASSWORD</label><input id="regPass" type="password" autocomplete="new-password" placeholder="Create password (4+ characters)"></div>
+    <button class="primary wide auth-submit" onclick="registerDemo()">CREATE ACCOUNT</button>
+    <div class="auth-divider"><span>ALREADY A MEMBER?</span></div>
+    <button class="linkbtn wide auth-register" onclick="show('login')">BACK TO LOGIN <b>→</b></button>
+    <p class="auth-note">Account creation requires the REX game server. Registration is not active in this demo build.</p>
+   </div>
+  </div>
+ </main>
 </section>
 <section id="lobby" class="screen">
 <header class="topbar">
