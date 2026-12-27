@@ -21,6 +21,95 @@
 .listrow{display:flex;justify-content:space-between;align-items:center;padding:13px 2px;border-bottom:1px solid #38294f;font-size:12px}.listrow:last-child{border:0}.chip{border:1px solid #65478a;border-radius:20px;padding:5px 9px;font-size:9px;color:#dbc5f4}.toast{position:absolute;top:72px;left:50%;transform:translateX(-50%);background:#f6eaff;color:#241331;padding:10px 16px;border-radius:10px;font-size:11px;font-weight:800;z-index:20;display:none;box-shadow:0 8px 22px #0008;max-width:90%;text-align:center}.offline{position:absolute;inset:0;background:#080611ee;z-index:30;display:none;align-items:center;justify-content:center;text-align:center;padding:24px}.offline.show{display:flex}.offlinebox{max-width:380px;padding:25px;border:1px solid #ff6b83;border-radius:17px;background:#1c1028}.offlinebox h2{margin:0 0 8px;color:#ff9aaa}.offlinebox p{font-size:12px;color:#cdbbdc}
 @media(max-height:420px){.topbar{height:48px}.content{padding:9px 15px}.hero{height:115px;padding:14px 20px}.hero h1{font-size:22px}.hero .primary{margin-top:7px}.game-card{height:120px;flex-basis:170px}.game-card .art{height:75px}.bottomnav{height:52px}.screen{padding-bottom:58px}.reel-machine{margin-top:8px;padding:10px}.reel{height:68px}.game-head{height:42px}}
 @media(max-width:700px){.content{padding-left:12px;padding-right:12px}.feature-grid{grid-template-columns:repeat(2,1fr)}.hero{padding:18px}.hero:after{right:4%;opacity:.65}.balance{padding:6px 9px}.topbar{padding:0 12px}.brand{font-size:20px}}
+
+/* REX LANDSCAPE HOME DESIGN */
+:root{
+ --gold:#ffd84d;--green:#54ed9b;--yellow:#ffe66b;
+ --purple:#9b65ff;--cyan:#55eaff;
+}
+#lobby{overflow:hidden!important;padding:0!important}
+#lobby .topbar{height:clamp(42px,10vh,58px);padding:0 3vw}
+#lobby .brand{font-size:clamp(18px,3vh,25px)}
+#lobby .balance{padding:5px 12px}
+#lobby .balance strong{color:var(--yellow)}
+.rex-home{
+ height:calc(100% - clamp(42px,10vh,58px) - 64px);
+ min-height:0;display:grid;grid-template-columns:1.05fr 1fr;
+ gap:clamp(8px,2vw,22px);padding:clamp(8px,2vh,16px) clamp(10px,2.5vw,28px);
+ overflow:hidden;
+}
+.rex-stage{
+ position:relative;min-width:0;min-height:0;overflow:hidden;
+ border:1px solid #7960c9;border-radius:20px;
+ background:radial-gradient(ellipse at 50% 55%,#573a9c 0,#211844 52%,#100c23 100%);
+ display:flex;flex-direction:column;align-items:center;justify-content:center;
+ box-shadow:inset 0 0 35px #8d62ff33,0 8px 25px #0008;
+}
+.stage-glow{position:absolute;width:70%;aspect-ratio:1;border-radius:50%;
+ background:radial-gradient(circle,#9e72ff55,transparent 68%);top:18%;left:15%}
+.stage-label{position:absolute;top:5%;left:6%;font-size:clamp(14px,2.8vh,23px);letter-spacing:3px}
+.stage-label b{color:#fff}.stage-label span{font-size:.48em;color:var(--green);letter-spacing:2px}
+.jackpot-box{position:absolute;right:5%;top:5%;text-align:center;padding:6px 10px;
+ border:1px solid #ffdc65;border-radius:10px;background:#151025cc;z-index:2}
+.jackpot-box small,.jackpot-box span{display:block;font-size:clamp(6px,1.1vh,9px);color:#ffe99b}
+.jackpot-box strong{display:block;font-size:clamp(13px,2.5vh,22px);color:var(--yellow);text-shadow:0 0 12px #ffcb38}
+.slot-art{position:relative;z-index:1;width:min(66%,330px);height:58%;
+ border:5px solid #f5d35c;border-radius:24px;
+ background:linear-gradient(110deg,#e7a72b,#fff17b 18%,#9b4bdb 35%,#3c216e 70%,#f5c34c);
+ box-shadow:0 0 24px #ffdc5d88,inset 0 0 20px #180b36;
+ display:flex;flex-direction:column;align-items:center;justify-content:center}
+.slot-crown{font-size:clamp(22px,5vh,42px);color:#ffe96b;text-shadow:0 0 14px #fff}
+.slot-sign{font-weight:1000;letter-spacing:2px;font-size:clamp(10px,2vh,16px);color:#fff;text-shadow:0 2px 5px #16092c}
+.slot-windows{display:flex;gap:5px;margin:7px 0;padding:7px;
+ border:3px solid #ffe87b;border-radius:12px;background:#160c2b;box-shadow:0 0 15px #ffdc57}
+.slot-windows span{width:clamp(30px,5vw,54px);height:clamp(36px,8vh,66px);
+ display:grid;place-items:center;border-radius:7px;background:linear-gradient(#fff,#e7d9ff);
+ color:#d52b59;font-size:clamp(23px,5vh,40px);font-weight:1000;text-shadow:0 2px #fff}
+.slot-lights{color:#fff2a2;letter-spacing:4px;font-size:clamp(8px,1.5vh,12px)}
+.coin{position:absolute;z-index:2;width:clamp(19px,4vh,32px);height:clamp(19px,4vh,32px);
+ border-radius:50%;display:grid;place-items:center;font-weight:1000;
+ color:#684000;background:radial-gradient(circle at 30% 25%,#fff7a5,#ffd02f 48%,#c17a12);
+ border:2px solid #fff0a0;box-shadow:0 0 13px #ffd33e99;animation:coinFloat 3s ease-in-out infinite alternate}
+.coin-a{left:12%;top:35%}.coin-b{right:12%;top:40%;animation-delay:.6s}
+.coin-c{left:23%;bottom:17%;animation-delay:1s}.coin-d{right:23%;bottom:19%;animation-delay:1.4s}
+@keyframes coinFloat{to{transform:translateY(-12px) rotate(18deg)}}
+.stage-caption{position:absolute;bottom:4%;font-size:clamp(8px,1.5vh,12px);letter-spacing:3px;color:#d7c5ff}
+.room-area{min-width:0;display:flex;flex-direction:column;justify-content:center;gap:clamp(7px,1.5vh,13px)}
+.room-heading{display:flex;align-items:center;justify-content:space-between}
+.room-heading b{font-size:clamp(12px,2.2vh,18px);letter-spacing:2px;color:#fff}
+.room-heading small{font-size:clamp(7px,1.2vh,9px);color:var(--green);letter-spacing:1px}
+.room-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(7px,1.5vw,14px)}
+.room-card{position:relative;overflow:hidden;min-width:0;height:clamp(75px,20vh,145px);
+ border:1px solid #ffffff55;border-radius:15px;color:white;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;
+ gap:3px;box-shadow:0 5px 14px #0007;isolation:isolate}
+.room-card:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.8;
+ background:radial-gradient(circle at 50% 20%,#ffffff66,transparent 55%)}
+.room-card:active{transform:scale(.97)}
+.room-symbol{font-size:clamp(23px,5vh,42px);line-height:1.1;text-shadow:0 0 14px #fff}
+.room-card b{font-size:clamp(9px,1.7vh,13px);letter-spacing:1px;text-shadow:0 2px 4px #000}
+.room-card small{font-size:clamp(6px,1.1vh,9px);letter-spacing:1px;color:#fff9}
+.room-purple{background:linear-gradient(145deg,#9d5cff,#32166d 75%)}
+.room-red{background:linear-gradient(145deg,#ff7650,#791c39 75%)}
+.room-blue{background:linear-gradient(145deg,#42c9f5,#123c81 75%)}
+.room-green{background:linear-gradient(145deg,#51e69b,#145b47 75%)}
+.room-footer{display:flex;justify-content:space-between;font-size:clamp(7px,1.2vh,9px);letter-spacing:1px;color:#a99bbd}
+.room-footer span:first-child{color:var(--green)}
+#nav{height:64px}
+@media(max-height:420px){
+ .rex-home{height:calc(100% - 48px - 52px);padding:6px 12px;gap:10px}
+ #lobby .topbar{height:48px}
+ .room-card{height:clamp(65px,19vh,90px)}
+ .slot-art{height:55%}
+ #nav{height:52px}
+}
+@media(max-width:520px){
+ .rex-home{grid-template-columns:.9fr 1.1fr;gap:7px;padding:7px}
+ .room-card{border-radius:10px}
+ .jackpot-box{right:3%;padding:4px 6px}
+ .slot-art{width:75%}
+}
+
 </style>
 </head>
 <body>
@@ -46,26 +135,39 @@
  </div>
 </section>
 <section id="lobby" class="screen">
- <header class="topbar"><div class="brand">REX<i>.</i></div><div class="top-actions"><div class="balance"><div><small>DEMO BALANCE</small><strong id="balTop">10,000</strong></div></div><button class="avatar" onclick="show('profile')">R</button></div></header>
- <main class="content">
-  <div class="hero"><div class="eyebrow">THE REX EXPERIENCE</div><h1>YOUR NEXT BIG<br>SPIN STARTS HERE</h1><p>Explore the club, choose a machine and enjoy the show.</p><button class="primary" onclick="openGame('REX ROYALE')">PLAY NOW</button></div>
-  <div class="section-head"><h2>FEATURED MACHINES</h2><span>SWIPE TO EXPLORE →</span></div>
-  <div class="game-row">
-   <article class="game-card" onclick="openGame('REX ROYALE')"><div class="art"><i class="orb one"></i><i class="orb two"></i></div><div class="playtag">PLAY</div><div class="game-title"><b>REX ROYALE</b><small>5 REELS • CLASSIC SLOT</small></div></article>
-   <article class="game-card" onclick="openGame('FIRE TEMPLE')"><div class="art"><i class="orb one"></i><i class="orb two"></i></div><div class="playtag">PLAY</div><div class="game-title"><b>FIRE TEMPLE</b><small>HOT REELS • DEMO</small></div></article>
-   <article class="game-card" onclick="openGame('OCEAN TREASURE')"><div class="art"><i class="orb one"></i><i class="orb two"></i></div><div class="playtag">PLAY</div><div class="game-title"><b>OCEAN TREASURE</b><small>DEEP SEA • DEMO</small></div></article>
-   <article class="game-card" onclick="openGame('ROYAL VAULT')"><div class="art"><i class="orb one"></i><i class="orb two"></i></div><div class="playtag">PLAY</div><div class="game-title"><b>ROYAL VAULT</b><small>LUCKY REELS • DEMO</small></div></article>
+<header class="topbar">
+ <div class="brand">REX<i>.</i></div>
+ <div class="top-actions">
+  <div class="balance"><div><small>DEMO COINS</small><strong id="balTop">10,000</strong></div></div>
+  <button class="avatar" onclick="show('profile')">R</button>
+ </div>
+</header>
+<main class="rex-home">
+ <div class="rex-stage">
+  <div class="stage-glow"></div>
+  <div class="stage-label"><b>REX</b> <span>GAME CLUB</span></div>
+  <div class="jackpot-box"><small>CLUB JACKPOT</small><strong>777,777</strong><span>✦ MEGA BONUS ✦</span></div>
+  <div class="slot-art">
+   <div class="slot-crown">♛</div>
+   <div class="slot-sign">REX ROYALE</div>
+   <div class="slot-windows"><span>7</span><span>7</span><span>7</span></div>
+   <div class="slot-lights">✦ ✧ ✦ ✧ ✦</div>
   </div>
-  <div class="section-head"><h2>CLUB SERVICES</h2><span>EXPLORE REX</span></div>
-  <div class="feature-grid">
-   <button class="feature" onclick="show('wallet')"><span class="ficon">◈</span><span><b>MY WALLET</b><small>Balance & history</small></span></button>
-   <button class="feature" onclick="show('promotion')"><span class="ficon">✦</span><span><b>PROMOTIONS</b><small>Club offers</small></span></button>
-   <button class="feature" onclick="show('profile')"><span class="ficon">◎</span><span><b>PLAYER PROFILE</b><small>Your account</small></span></button>
-   <button class="feature" onclick="show('missions')"><span class="ficon">▤</span><span><b>MISSIONS</b><small>Daily activities</small></span></button>
-   <button class="feature" onclick="show('settings')"><span class="ficon">⚙</span><span><b>SETTINGS</b><small>Game preferences</small></span></button>
-   <button class="feature" onclick="show('support')"><span class="ficon">?</span><span><b>SUPPORT</b><small>Help center</small></span></button>
+  <div class="coin coin-a">R</div><div class="coin coin-b">✦</div>
+  <div class="coin coin-c">R</div><div class="coin coin-d">✧</div>
+  <div class="stage-caption">CHOOSE YOUR ROOM</div>
+ </div>
+ <div class="room-area">
+  <div class="room-heading"><b>GAME ROOMS</b><small>SELECT A MACHINE</small></div>
+  <div class="room-grid">
+   <button class="room-card room-purple" onclick="openGame('REX ROYALE')"><span class="room-symbol">♛</span><b>REX ROYALE</b><small>ROYAL 777</small></button>
+   <button class="room-card room-red" onclick="openGame('FIRE TEMPLE')"><span class="room-symbol">♨</span><b>FIRE TEMPLE</b><small>DRAGON SPIN</small></button>
+   <button class="room-card room-blue" onclick="openGame('OCEAN TREASURE')"><span class="room-symbol">♆</span><b>OCEAN TREASURE</b><small>DEEP SEA</small></button>
+   <button class="room-card room-green" onclick="openGame('ROYAL VAULT')"><span class="room-symbol">❖</span><b>ROYAL VAULT</b><small>LUCKY COINS</small></button>
   </div>
- </main>
+  <div class="room-footer"><span>● ONLINE CLUB</span><span>REX COLLECTION</span></div>
+ </div>
+</main>
 </section>
 <section id="wallet" class="screen"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>MY WALLET</b><span class="chip">DEMO</span></header><main class="content"><h1 class="page-title">Wallet Overview</h1><p class="sub">Demo credits only. No real-money deposits or withdrawals.</p><div class="panel"><div class="tiny">AVAILABLE DEMO CREDITS</div><div style="font-size:34px;color:var(--gold);font-weight:1000" id="walletBal">10,000</div><div class="listrow"><span>Account type</span><b>Demo player</b></div><div class="listrow"><span>Recent activity</span><b id="lastActivity">No activity yet</b></div></div><button class="primary" onclick="toast('Real-money wallet is not enabled in this demo.')">WALLET DETAILS</button></main></section>
 <section id="profile" class="screen"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>PLAYER PROFILE</b><span class="avatar">R</span></header><main class="content"><h1 class="page-title">Player Center</h1><p class="sub">Your REX club identity</p><div class="panel center"><div class="avatar" style="width:68px;height:68px;margin:auto;font-size:25px">R</div><h2 id="profileName">Guest Player</h2><span class="chip">DEMO MEMBER</span></div><div class="panel"><div class="listrow"><span>Player ID</span><b id="playerId">GUEST-001</b></div><div class="listrow"><span>Member status</span><b>Demo</b></div><div class="listrow"><span>Game mode</span><b>Online required</b></div></div><button class="iconbtn" onclick="logoutDemo()">LOG OUT</button></main></section>
