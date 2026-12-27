@@ -210,6 +210,114 @@
 @media(max-width:650px){.welcome-wrap{grid-template-columns:1fr;grid-template-rows:1fr auto;gap:3px;padding:38px 18px 12px}.welcome-art{height:48vh;min-height:150px}.welcome-slot{height:70%;width:78%}.welcome-actions{max-width:420px;gap:8px;padding-top:0}.welcome-title{font-size:clamp(15px,2.6vh,22px)}.welcome-btn{min-height:38px}.welcome-fruit.left{left:4%}.welcome-fruit.right{right:4%}.welcome-side{display:none}}
 @media(max-height:420px){.welcome-wrap{padding:8px 28px;grid-template-columns:1.15fr .85fr;gap:10px}.welcome-art{height:82vh}.welcome-slot{height:65%;min-height:130px}.welcome-actions{gap:7px;padding-top:18px}.welcome-btn{min-height:34px}.welcome-title{font-size:16px}.welcome-tagline,.welcome-foot{font-size:7px}.welcome-brand{top:5px}}
 
+
+/* REX CLUB UI — complete visual pass */
+:root{--bg:#090b18;--panel:#12182a;--panel2:#19243b;--line:#293a5d;--purple:#8b6cff;--cyan:#53e6f2;--pink:#ff6eac;--gold:#ffd36a;--white:#f6f7ff;--muted:#98a5bf;--green:#54e0a0}
+#app{background:radial-gradient(ellipse at 50% -30%,#263c72 0,#11172c 43%,#080b16 82%)}
+.screen{background:transparent}
+.topbar{background:linear-gradient(90deg,#0d1425f5,#172440f5,#0d1425f5);border-bottom:1px solid #4d638c66;box-shadow:0 8px 26px #0008}
+.brand{text-shadow:0 0 18px #53e6f277}.brand i{color:var(--cyan)}
+.iconbtn,.chip{border-color:#405579;background:#17233a;color:#e8f1ff}
+.balance{border-color:#5d7095;background:#101b30;cursor:pointer}.balance strong{color:#ffe18b}
+.top-shortcut{border:1px solid #405579;border-radius:10px;background:#17233a;color:#d8e6ff;padding:8px 11px;font-size:9px;font-weight:900;letter-spacing:1px}
+#lobby .topbar{background:linear-gradient(90deg,#0b1426f5,#172b49f5,#0b1426f5)}
+.rex-home{height:calc(100% - clamp(42px,10vh,58px) - 64px);grid-template-columns:1.02fr 1fr;gap:clamp(10px,2vw,24px);padding:clamp(9px,2vh,18px) clamp(12px,2.8vw,32px)}
+.rex-stage{border:1px solid #526b9a;border-radius:24px;background:radial-gradient(ellipse at 50% 48%,#31598a 0,#1b2c50 48%,#0d172b 100%);box-shadow:inset 0 0 50px #53dff222,0 14px 32px #0008}
+.stage-glow{background:radial-gradient(circle,#5eeaff38,transparent 68%)}
+.stage-label span{color:#8cebf0}
+.jackpot-box{border-color:#e5bd68;background:#111a2bcc;box-shadow:0 5px 18px #0006}
+.jackpot-box strong{color:#ffe18b;text-shadow:0 0 13px #ffca53}
+.slot-art{border:5px solid #b8c8df;border-radius:28px;background:linear-gradient(110deg,#6c86a9,#e7efff 17%,#5676a8 35%,#1a3158 70%,#d8e5f8);box-shadow:0 0 26px #63dcf655,inset 0 0 22px #08152a}
+.slot-crown{color:#ffe7a0;text-shadow:0 0 15px #fff}
+.slot-windows{border-color:#dce8f8;background:#0c1830;box-shadow:0 0 16px #53dff277}
+.slot-windows span{background:linear-gradient(#fff,#dbe7fa);color:#2862a0}
+.coin{color:#233d62;background:radial-gradient(circle at 30% 25%,#fff,#b9edff 48%,#568fc7);border-color:#e4f8ff;box-shadow:0 0 13px #6be9ff88}
+.room-heading b{letter-spacing:2px}
+.room-card{border-radius:18px;height:clamp(82px,21vh,158px);border:1px solid #ffffff70;box-shadow:0 9px 20px #0008,inset 0 1px #ffffff55;transition:transform .2s,filter .2s}
+.room-card:active{transform:scale(.97)}
+.room-purple{background:radial-gradient(circle at 50% 12%,#b6a2ff 0,#6847b6 35%,#201d52 100%)}
+.room-red{background:radial-gradient(circle at 50% 12%,#ffc18a 0,#bd4e50 38%,#421d3e 100%)}
+.room-blue{background:radial-gradient(circle at 50% 12%,#b5f6ff 0,#3089bc 38%,#172d5b 100%)}
+.room-green{background:radial-gradient(circle at 50% 12%,#b5ffd8 0,#339d82 38%,#153b45 100%)}
+.room-symbol{font-size:clamp(27px,6vh,50px);filter:drop-shadow(0 5px 7px #0008)}
+.room-card b{font-size:clamp(9px,1.8vh,14px);letter-spacing:1.2px}
+.room-card small{font-size:clamp(6px,1.2vh,9px);font-weight:800}
+.room-footer{color:#b5c3da}
+.room-footer span:first-child{color:#7df0b5}
+.bottomnav{background:#0b1325f2;border-top:1px solid #425a80}
+.navbtn.active{color:#72e9f1;text-shadow:0 0 12px #53e6f2}
+.fullpage{padding:0!important;padding-bottom:0!important;overflow:hidden!important;display:none;flex-direction:column}
+.fullpage.active{display:flex;padding-bottom:0!important}.fullpage#wallet.active{padding-bottom:64px!important}.fullpage>.content{flex:1;min-height:0;overflow:auto}
+.fullpage>.topbar{position:relative;flex:0 0 58px;height:58px}
+.page-shell{width:min(100%,1050px);margin:0 auto;padding:clamp(15px,3vh,28px) clamp(14px,3vw,34px);min-height:0;overflow:auto;flex:1}
+.page-kicker{font-size:9px;font-weight:900;letter-spacing:3px;color:#7be6ef}
+.page-title{font-size:clamp(22px,4vh,32px);letter-spacing:.2px;margin:8px 0 4px}
+.sub{color:#a8b5ca;line-height:1.5}
+.wallet-shell{max-width:900px}
+.wallet-hero{position:relative;overflow:hidden;min-height:150px;padding:24px 28px;border:1px solid #6d83a9;border-radius:22px;background:radial-gradient(circle at 90% 20%,#517ba5 0,transparent 34%),linear-gradient(115deg,#203c63,#15233f 58%,#10192d);box-shadow:0 14px 30px #0006}
+.wallet-hero small,.wallet-hero span{display:block;font-size:9px;letter-spacing:2px;color:#c3d6f0;font-weight:800}
+.wallet-hero strong{display:block;font-size:clamp(34px,7vh,52px);line-height:1.3;color:#fff0b2;text-shadow:0 0 16px #ffd36a55}
+.wallet-hero span{color:#7de5b5;font-size:8px;margin-top:4px}
+.wallet-emblem{position:absolute;right:8%;top:10%;font-size:clamp(65px,12vh,105px);color:#d9f8ff55;text-shadow:0 0 28px #64dff855}
+.wallet-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}
+.action-tile{min-height:108px;border:1px solid #465e82;border-radius:17px;background:linear-gradient(145deg,#1c2b47,#111a2d);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;box-shadow:0 8px 18px #0005}
+.action-tile>span{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:23px;font-weight:900;background:#263e5e;color:#8beaf1}
+.action-tile b{font-size:11px;letter-spacing:1px}.action-tile small{font-size:8px;color:#a7b5ce}
+.deposit-tile>span{color:#7df0b5;background:#1b4a46}.withdraw-tile>span{color:#ffbd9a;background:#553b3b}
+.wallet-info{margin-top:12px}
+.panel{background:linear-gradient(145deg,#192640,#10192c);border-color:#344968;box-shadow:0 10px 24px #0004}
+.transaction-shell{max-width:720px;text-align:center}
+.transaction-mark{width:64px;height:64px;margin:4px auto 14px;border-radius:20px;display:grid;place-items:center;font-size:35px;font-weight:800;box-shadow:0 10px 22px #0005}
+.deposit-mark{background:linear-gradient(145deg,#1f725d,#163e46);color:#9affd2;border:1px solid #6ae3b5}
+.withdraw-mark{background:linear-gradient(145deg,#71413d,#3a293d);color:#ffc4a7;border:1px solid #e99a7d}
+.transaction-card{max-width:540px;margin:18px auto;padding:clamp(17px,3vw,28px);border:1px solid #3b5377;border-radius:20px;background:linear-gradient(145deg,#1a2943,#10192c);text-align:left;box-shadow:0 15px 32px #0006}
+.transaction-card .field{margin:12px 0}
+.transaction-card .field span{display:block;font-size:9px;letter-spacing:1.5px;color:#c1d0e5;margin-bottom:7px}
+.transaction-card input,.transaction-card select{width:100%;padding:13px;border-radius:11px;border:1px solid #405a7f;background:#0b1426;color:white;outline:none}
+.amount-presets{display:flex;gap:8px;margin:10px 0 15px}
+.amount-presets button{flex:1;padding:9px 4px;border:1px solid #48658a;border-radius:9px;background:#1b304d;color:#d9eaff;font-size:10px}
+.notice-line{padding:11px 12px;border-radius:10px;background:#26334a;color:#bdcce0;font-size:10px;line-height:1.5;margin:14px 0}
+.transaction-card .primary{background:linear-gradient(100deg,#427e9c,#4d61a9);box-shadow:0 4px 0 #273d68,0 8px 18px #0005}
+.history-empty{min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}
+.history-empty div{font-size:38px;color:#7de4ed}.history-empty b{font-size:14px}.history-empty small{font-size:10px;color:#9eacc4}
+#wallet .page-shell{padding-bottom:20px}#profile .content,#promotion .content,#missions .content,#settings .content,#support .content{max-width:920px}
+#game .game-head{background:#0c1527;border-color:#3b5377}
+#game .reel-machine{border-color:#839bbd;background:linear-gradient(145deg,#253d60,#101a30);box-shadow:0 0 30px #53e6f222}
+#game .reels{border-color:#a8c4e5;background:#07101e}
+#game .reel{background:linear-gradient(#fff,#dce9fb);color:#285a91}
+#game .spinbtn{background:radial-gradient(circle at 35% 25%,#fff,#82f4e8 45%,#2381a6 80%);color:#0d2d4a;border-color:#e0ffff;box-shadow:0 5px 0 #174e72,0 0 25px #53e6f255}
+@media(max-width:650px){
+ .rex-home{grid-template-columns:.86fr 1.14fr;gap:7px;padding:7px}
+ .room-grid{gap:7px}
+ .room-card{height:clamp(76px,20vh,125px);border-radius:12px}
+ .room-symbol{font-size:clamp(22px,5vh,36px)}
+ .wallet-actions{gap:7px}.action-tile{min-height:92px}
+ .wallet-hero{padding:19px}.wallet-info{padding:10px}
+}
+@media(max-height:460px){
+ .fullpage>.topbar{flex-basis:44px;height:44px}
+ .page-shell{padding:9px 16px}
+ .wallet-hero{min-height:105px;padding:12px 20px}
+ .wallet-actions{margin:8px 0}.action-tile{min-height:70px}
+ .transaction-mark{width:42px;height:42px;margin:0 auto 5px;font-size:24px}
+ .transaction-shell .page-title{margin:3px 0}.transaction-shell .sub{margin-bottom:5px}
+ .transaction-card{margin:7px auto;padding:10px 14px}
+ .transaction-card .field{margin:6px 0}
+ .transaction-card input,.transaction-card select{padding:8px}
+ .notice-line{margin:7px 0;padding:7px;font-size:8px}
+}
+
+
+#profile .content,#promotion .content,#missions .content,#settings .content,#support .content{padding-top:clamp(16px,3vh,30px)}
+#profile .panel.center{padding:clamp(20px,4vh,34px);background:radial-gradient(circle at 50% 0,#31537a 0,#1a2b46 45%,#111b2e 100%)}
+#profile .panel.center .avatar{background:linear-gradient(145deg,#9defff,#386eaa);border:2px solid #e1faff;color:#12385c;box-shadow:0 0 22px #6de9ff55}
+#profile h2{font-size:clamp(18px,3vh,25px);margin:10px 0}
+#profile .content>button{min-height:42px}
+#promotion .panel,#missions .panel,#settings .panel,#support .panel{border-radius:18px}
+#promotion .panel:first-of-type{background:radial-gradient(circle at 90% 5%,#536d9a 0,transparent 36%),linear-gradient(145deg,#263c60,#121d32)}
+#missions .listrow,#settings .listrow{padding:15px 5px}
+#support .panel{padding:clamp(18px,3vh,28px)}
+
 </style>
 </head>
 <body>
@@ -318,12 +426,52 @@
  </div>
 </main>
 </section>
-<section id="wallet" class="screen"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>MY WALLET</b><span class="chip">DEMO</span></header><main class="content"><h1 class="page-title">Wallet Overview</h1><p class="sub">Demo credits only. No real-money deposits or withdrawals.</p><div class="panel"><div class="tiny">AVAILABLE DEMO CREDITS</div><div style="font-size:34px;color:var(--gold);font-weight:1000" id="walletBal">10,000</div><div class="listrow"><span>Account type</span><b>Demo player</b></div><div class="listrow"><span>Recent activity</span><b id="lastActivity">No activity yet</b></div></div><button class="primary" onclick="toast('Real-money wallet is not enabled in this demo.')">WALLET DETAILS</button></main></section>
-<section id="profile" class="screen"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>PLAYER PROFILE</b><span class="avatar">R</span></header><main class="content"><h1 class="page-title">Player Center</h1><p class="sub">Your REX club identity</p><div class="panel center"><div class="avatar" style="width:68px;height:68px;margin:auto;font-size:25px">R</div><h2 id="profileName">Guest Player</h2><span class="chip">DEMO MEMBER</span></div><div class="panel"><div class="listrow"><span>Player ID</span><b id="playerId">GUEST-001</b></div><div class="listrow"><span>Member status</span><b>Demo</b></div><div class="listrow"><span>Game mode</span><b>Online required</b></div></div><button class="iconbtn" onclick="logoutDemo()">LOG OUT</button></main></section>
-<section id="promotion" class="screen"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>PROMOTIONS</b><span class="chip">CLUB</span></header><main class="content"><h1 class="page-title">Club Promotions</h1><p class="sub">Offers and events will appear here when enabled by the server.</p><div class="panel"><div class="eyebrow">WELCOME EVENT</div><h2>REX STARTER SHOWCASE</h2><p class="sub">Explore demo machines and learn how the game works.</p><button class="primary" onclick="openGame('REX ROYALE')">EXPLORE GAME</button></div><div class="panel"><div class="eyebrow">COMING SOON</div><h2>Weekly Club Events</h2><p class="sub">Event schedules are not connected yet.</p></div></main></section>
-<section id="missions" class="screen"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>MISSIONS</b><span class="chip">DAILY</span></header><main class="content"><h1 class="page-title">Daily Missions</h1><p class="sub">Demo tasks for exploring the interface.</p><div class="panel"><div class="listrow"><span>Visit the REX lobby</span><span class="chip">READY</span></div><div class="listrow"><span>Open a game machine</span><span class="chip">READY</span></div><div class="listrow"><span>Try a demo spin</span><span class="chip">READY</span></div></div></main></section>
-<section id="settings" class="screen"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>SETTINGS</b><span class="chip">PREFERENCES</span></header><main class="content"><h1 class="page-title">Game Settings</h1><div class="panel"><div class="listrow"><span>Sound effects</span><button class="chip" onclick="toggleSound(this)">ON</button></div><div class="listrow"><span>Animations</span><button class="chip" onclick="toggleAnim(this)">ON</button></div><div class="listrow"><span>Connection</span><b id="connText">Checking…</b></div><div class="listrow"><span>Version</span><b>REX UI Prototype 2.1</b></div></div></main></section>
-<section id="support" class="screen"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>SUPPORT CENTER</b><span class="chip">HELP</span></header><main class="content"><h1 class="page-title">How can we help?</h1><div class="panel"><h3>Connection required</h3><p class="sub">REX is designed for online play. If the server is unavailable, game actions remain locked.</p><button class="iconbtn" onclick="checkConnection()">CHECK CONNECTION</button></div></main></section>
+<section id="wallet" class="screen fullpage">
+ <header class="topbar"><button class="iconbtn" onclick="show('lobby')">← LOBBY</button><b>MY WALLET</b><span class="chip">DEMO ACCOUNT</span></header>
+ <main class="page-shell wallet-shell">
+  <div class="page-kicker">REX MEMBER CENTER</div><h1 class="page-title">Wallet Overview</h1><p class="sub">Manage your demo balance and view account activity.</p>
+  <div class="wallet-hero"><div><small>AVAILABLE DEMO CREDITS</small><strong id="walletBal">10,000</strong><span>● DEMO BALANCE</span></div><div class="wallet-emblem">◈</div></div>
+  <div class="wallet-actions">
+   <button class="action-tile deposit-tile" onclick="show('deposit')"><span>＋</span><b>DEPOSIT</b><small>Demo preview</small></button>
+   <button class="action-tile withdraw-tile" onclick="show('withdraw')"><span>↗</span><b>WITHDRAW</b><small>Demo preview</small></button>
+   <button class="action-tile history-tile" onclick="show('history')"><span>▤</span><b>HISTORY</b><small>Recent activity</small></button>
+  </div>
+  <div class="wallet-info panel"><div class="listrow"><span>Account type</span><b>Guest demo</b></div><div class="listrow"><span>Payment services</span><b>Not connected</b></div><div class="listrow"><span>Real-money transactions</span><b>Disabled</b></div></div>
+ </main>
+</section>
+<section id="deposit" class="screen fullpage">
+ <header class="topbar"><button class="iconbtn" onclick="show('wallet')">← WALLET</button><b>DEPOSIT</b><span class="chip">DEMO ONLY</span></header>
+ <main class="page-shell transaction-shell">
+  <div class="transaction-mark deposit-mark">＋</div><div class="page-kicker">ADD FUNDS</div><h1 class="page-title">Deposit Center</h1><p class="sub">This screen is a design preview. No payment can be submitted.</p>
+  <div class="transaction-card">
+   <label class="field"><span>DEMO AMOUNT</span><input id="depositAmount" type="number" min="100" placeholder="Enter amount"></label>
+   <div class="amount-presets"><button onclick="setAmount('depositAmount',1000)">1,000</button><button onclick="setAmount('depositAmount',5000)">5,000</button><button onclick="setAmount('depositAmount',10000)">10,000</button></div>
+   <div class="notice-line">ⓘ Real deposits require a secure connected game server and verified payment provider.</div>
+   <button class="primary wide" onclick="transactionUnavailable('Deposit')">CONTINUE</button>
+  </div>
+ </main>
+</section>
+<section id="withdraw" class="screen fullpage">
+ <header class="topbar"><button class="iconbtn" onclick="show('wallet')">← WALLET</button><b>WITHDRAW</b><span class="chip">DEMO ONLY</span></header>
+ <main class="page-shell transaction-shell">
+  <div class="transaction-mark withdraw-mark">↗</div><div class="page-kicker">CASH OUT</div><h1 class="page-title">Withdrawal Center</h1><p class="sub">Withdrawal is unavailable in this demo build.</p>
+  <div class="transaction-card">
+   <label class="field"><span>AMOUNT</span><input id="withdrawAmount" type="number" min="100" placeholder="Enter amount"></label>
+   <label class="field"><span>PAYMENT METHOD</span><select id="withdrawMethod"><option value="">Select a method</option><option>Bank transfer</option><option>Mobile wallet</option></select></label>
+   <div class="notice-line">ⓘ No payment details are collected or stored in this prototype.</div>
+   <button class="primary wide" onclick="transactionUnavailable('Withdrawal')">SUBMIT REQUEST</button>
+  </div>
+ </main>
+</section>
+<section id="history" class="screen fullpage">
+ <header class="topbar"><button class="iconbtn" onclick="show('wallet')">← WALLET</button><b>TRANSACTION HISTORY</b><span class="chip">ACTIVITY</span></header>
+ <main class="page-shell"><div class="page-kicker">ACCOUNT RECORDS</div><h1 class="page-title">Recent Activity</h1><p class="sub">Your demo account activity appears here.</p><div class="panel history-empty"><div>▤</div><b>No transactions yet</b><small>When demo activity is recorded, it will appear here.</small></div></main>
+</section>
+<section id="profile" class="screen fullpage"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>PLAYER PROFILE</b><span class="avatar">R</span></header><main class="content"><h1 class="page-title">Player Center</h1><p class="sub">Your REX club identity</p><div class="panel center"><div class="avatar" style="width:68px;height:68px;margin:auto;font-size:25px">R</div><h2 id="profileName">Guest Player</h2><span class="chip">DEMO MEMBER</span></div><div class="panel"><div class="listrow"><span>Player ID</span><b id="playerId">GUEST-001</b></div><div class="listrow"><span>Member status</span><b>Demo</b></div><div class="listrow"><span>Game mode</span><b>Online required</b></div></div><button class="iconbtn" onclick="logoutDemo()">LOG OUT</button></main></section>
+<section id="promotion" class="screen fullpage"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>PROMOTIONS</b><span class="chip">CLUB</span></header><main class="content"><h1 class="page-title">Club Promotions</h1><p class="sub">Offers and events will appear here when enabled by the server.</p><div class="panel"><div class="eyebrow">WELCOME EVENT</div><h2>REX STARTER SHOWCASE</h2><p class="sub">Explore demo machines and learn how the game works.</p><button class="primary" onclick="openGame('REX ROYALE')">EXPLORE GAME</button></div><div class="panel"><div class="eyebrow">COMING SOON</div><h2>Weekly Club Events</h2><p class="sub">Event schedules are not connected yet.</p></div></main></section>
+<section id="missions" class="screen fullpage"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>MISSIONS</b><span class="chip">DAILY</span></header><main class="content"><h1 class="page-title">Daily Missions</h1><p class="sub">Demo tasks for exploring the interface.</p><div class="panel"><div class="listrow"><span>Visit the REX lobby</span><span class="chip">READY</span></div><div class="listrow"><span>Open a game machine</span><span class="chip">READY</span></div><div class="listrow"><span>Try a demo spin</span><span class="chip">READY</span></div></div></main></section>
+<section id="settings" class="screen fullpage"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>SETTINGS</b><span class="chip">PREFERENCES</span></header><main class="content"><h1 class="page-title">Game Settings</h1><div class="panel"><div class="listrow"><span>Sound effects</span><button class="chip" onclick="toggleSound(this)">ON</button></div><div class="listrow"><span>Animations</span><button class="chip" onclick="toggleAnim(this)">ON</button></div><div class="listrow"><span>Connection</span><b id="connText">Checking…</b></div><div class="listrow"><span>Version</span><b>REX UI Prototype 2.1</b></div></div></main></section>
+<section id="support" class="screen fullpage"><header class="topbar"><button class="iconbtn" onclick="show('lobby')">← HOME</button><b>SUPPORT CENTER</b><span class="chip">HELP</span></header><main class="content"><h1 class="page-title">How can we help?</h1><div class="panel"><h3>Connection required</h3><p class="sub">REX is designed for online play. If the server is unavailable, game actions remain locked.</p><button class="iconbtn" onclick="checkConnection()">CHECK CONNECTION</button></div></main></section>
 <section id="game" class="screen no-nav game-screen"><div class="game-head"><button class="iconbtn" onclick="show('lobby')">← LOBBY</button><b id="gameName">REX ROYALE</b><div class="balance"><div><small>DEMO CREDITS</small><strong id="gameBal">10,000</strong></div></div></div><div class="reel-machine"><div class="machine-name">✦ REX GAME CLUB ✦</div><div class="reels" id="reels"><div class="reel">7</div><div class="reel">◆</div><div class="reel">★</div><div class="reel">7</div><div class="reel">◆</div></div><div class="game-controls"><div class="bet-control"><small>BET SIZE</small><button onclick="changeBet(-100)">−</button><b id="bet">100</b><button onclick="changeBet(100)">+</button></div><button class="spinbtn" id="spin" onclick="spin()">SPIN</button><div class="bet-control"><small>LINES</small><b>5 ACTIVE</b><small>DEMO MODE</small></div></div><div class="result" id="result">Ready to play • Demo credits only</div></div><div class="center tiny" style="padding:14px">This is a visual demo. No real-money wagering or payouts.</div></section>
 <div class="bottomnav" id="nav" style="display:none">
  <button class="navbtn active" data-page="lobby" onclick="show('lobby')"><span class="ni">⌂</span>LOBBY</button>
@@ -347,6 +495,8 @@ function show(id){if(!online() && !['welcome','login','register','settings','sup
  if(id==='wallet')document.getElementById('walletBal').textContent=balance.toLocaleString();
  if(id==='profile'){document.getElementById('profileName').textContent=player;document.getElementById('playerId').textContent=player==='Guest Player'?'GUEST-001':'DEMO-'+player.toUpperCase().replace(/\W/g,'').slice(0,8)}
 }
+function setAmount(id,value){const el=document.getElementById(id);if(el)el.value=value}
+function transactionUnavailable(kind){toast(kind+' is not available. This is a UI demo; no payment server is connected.')}
 function guestDemo(){if(!checkConnection())return;player='Guest Player';show('lobby');toast('Guest demo entered. Demo credits only.');}
 function loginDemo(){if(!checkConnection())return;let n=document.getElementById('loginName').value.trim(),p=document.getElementById('loginPass').value;if(!n||!p){toast('Enter player ID and password.');return}toast('Server authentication is not connected yet.');}
 function registerDemo(){if(!checkConnection())return;let n=document.getElementById('regName').value.trim(),p=document.getElementById('regPass').value;if(!n||p.length<4){toast('Enter a name and password (4+ characters).');return}toast('Registration requires the REX account server, not enabled in this build.');}
